@@ -3,6 +3,8 @@
 // Craft note:
 // It opens with the alibi every boss wants (left on time), then spends the
 // rest on one vivid, unverifiable-but-believable rescue instead of traffic.
+// "Return the hero" flips the toddler into the protagonist, so the excuse
+// lands as a favor done, not a delay suffered.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
